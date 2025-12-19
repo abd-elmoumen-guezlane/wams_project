@@ -1,0 +1,17 @@
+{
+  "service": {
+    "name": "menu-service",
+    "id": "menu-service-172.20.10.3",
+    "address": "172.20.10.3",
+    "port": 8000,
+    "tags": ["django", "menu"],
+    "checks": [
+      {
+        "http": "http://172.20.10.3:8000/health",
+        "interval": "10s",
+        "timeout": "5s",
+        "name": "menu-service-health-check"
+      }
+    ]
+  }
+}
