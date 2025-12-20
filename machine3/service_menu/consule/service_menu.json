@@ -4,14 +4,19 @@
     "id": "menu-service-172.20.10.3",
     "address": "172.20.10.3",
     "port": 8000,
-    "tags": ["django", "menu"],
+    "tags": ["django", "menu", "api"],
     "checks": [
       {
-        "http": "http://172.20.10.3:8000/health",
+        "http": "http://172.20.10.3:8000/health/",
         "interval": "10s",
         "timeout": "5s",
-        "name": "menu-service-health-check"
+        "name": "menu-service-health-check",
+        "deregister_critical_service_after": "30s"
       }
-    ]
+    ],
+    "meta": {
+      "version": "1.0",
+      "framework": "django-6.0"
+    }
   }
 }
