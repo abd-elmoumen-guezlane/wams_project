@@ -14,6 +14,5 @@ class MenuItemViewSet(viewsets.ModelViewSet):
     serializer_class = MenuItemSerializer
 
 
-
 def health(request):
     return JsonResponse({"status": "UP"})
